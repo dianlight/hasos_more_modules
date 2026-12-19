@@ -547,7 +547,7 @@ jobs:
         with:
           repository: lxin/quic
           # renovate: datasource=git-refs packageName=https://github.com/lxin/quic
-          ref: 9bb938eb261d66fa6c83695426331a9e5e26b21d
+          ref: 290b095bb3095ddac4021b42db7cb1847d23d0d9
           path: lxin-quic
           fetch-depth: 1
 
