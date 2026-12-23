@@ -1,9 +1,10 @@
 name: Build HAOS Kernel Modules
 
 on:
-  # Run daily at 06:00 UTC to pick up new HAOS releases automatically.
+  # Run daily at 03:17 UTC (off the hour to reduce GitHub schedule queue delays)
+  # to pick up new HAOS releases automatically.
   schedule:
-    - cron: "0 3 * * *"
+    - cron: "17 3 * * *"
 
   # Allow manual triggering from the GitHub UI.
   workflow_dispatch:
